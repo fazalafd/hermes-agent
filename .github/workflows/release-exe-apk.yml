@@ -18,6 +18,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/setup-pm
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "26"
       - uses: pnpm/action-setup@v4
         with:
           version: "11.17.0"
