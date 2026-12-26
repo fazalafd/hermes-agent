@@ -23,7 +23,7 @@ jobs:
           node-version: "26"
       - uses: pnpm/action-setup@v4
         with:
-          version: "11.17.0"
+          version: "12"
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: x86_64-pc-windows-msvc
